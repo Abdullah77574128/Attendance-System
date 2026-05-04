@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-05-04T04:46:00.085140",
+  "class_id": null,
+  "note": null,
+  "image_path": "C:\\Users\\HP\\Attendance system 1.3\\data\\class_images\\20260504\\044600_42ac7914-ebf4-43a4-8614-fbbc61e39fcd.jpeg",
+  "annotated_image_path": "C:\\Users\\HP\\Attendance system 1.3\\data\\class_images\\20260504\\044600_42ac7914-ebf4-43a4-8614-fbbc61e39fcd_annotated.jpeg",
+  "present_students": [
+    "1234422"
+  ],
+  "face_count": 1
+}
